@@ -1,0 +1,157 @@
+{
+  "advisories_by_ecosystem_query": {
+    "composer": 56,
+    "go": 77,
+    "maven": 52,
+    "npm": 204,
+    "nuget": 30,
+    "pip": 124,
+    "rubygems": 26,
+    "rust": 12
+  },
+  "advisories_total": 581,
+  "advisories_with_fix_refs": 533,
+  "diffs_failed": 0,
+  "diffs_fetched": 600,
+  "followup_advisories": 12,
+  "followup_examples": [
+    {
+      "cve_id": "CVE-2026-85393",
+      "ghsa_id": "GHSA-2g46-22mc-6gwp",
+      "other_ids": [
+        "CVE-2026-33894",
+        "GHSA-6QRW-M8CV-HCXF",
+        "GHSA-86W9-CPQP-85RV",
+        "GHSA-PPP5-5V6C-4JWP"
+      ],
+      "phrases": [
+        "incomplete fix"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-123119",
+      "ghsa_id": "GHSA-c7hm-wqwp-f9v8",
+      "other_ids": [
+        "CVE-2024-50342"
+      ],
+      "phrases": [
+        "incomplete fix"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-121373",
+      "ghsa_id": "GHSA-wm2w-4mgj-vw33",
+      "other_ids": [
+        "CVE-2026-48761"
+      ],
+      "phrases": [
+        "incomplete fix"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-118517",
+      "ghsa_id": "GHSA-c76g-9c4c-gxrw",
+      "other_ids": [
+        "CVE-2026-45066"
+      ],
+      "phrases": [
+        "incomplete fix"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-142590",
+      "ghsa_id": "GHSA-frgv-948x-h96g",
+      "other_ids": [
+        "CVE-2026-26962"
+      ],
+      "phrases": [
+        "fix for cve-2026-26962 was incomplete",
+        "incomplete fix"
+      ]
+    },
+    {
+      "cve_id": null,
+      "ghsa_id": "GHSA-8rrx-5c4m-whxc",
+      "other_ids": [
+        "GHSA-8QJ2-C6Q4-F399"
+      ],
+      "phrases": [
+        "incomplete fix"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-101030",
+      "ghsa_id": "GHSA-wh26-m7f7-f77g",
+      "other_ids": [
+        "CVE-2026-25219",
+        "CVE-2026-45192"
+      ],
+      "phrases": [
+        "incomplete fix"
+      ]
+    },
+    {
+      "cve_id": null,
+      "ghsa_id": "GHSA-6jjj-57g2-ph6c",
+      "other_ids": [
+        "CVE-2026-55828",
+        "GHSA-F9M7-VC86-P6JJ"
+      ],
+      "phrases": [
+        "incomplete fix"
+      ]
+    },
+    {
+      "cve_id": null,
+      "ghsa_id": "GHSA-fr98-mjq9-7jmj",
+      "other_ids": [
+        "CVE-2026-27732",
+        "CVE-2026-39370",
+        "GHSA-CMCR-Q4JF-P6Q9"
+      ],
+      "phrases": [
+        "incomplete fix"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-63479",
+      "ghsa_id": "GHSA-rc2h-3q45-5h55",
+      "other_ids": [
+        "CVE-2026-48089",
+        "GHSA-6P54-FW2F-Q7GF"
+      ],
+      "phrases": [
+        "bypass patch"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-145156",
+      "ghsa_id": "GHSA-8g6g-w2rq-xcmc",
+      "other_ids": [
+        "GHSA-374F-7CHJ-9948"
+      ],
+      "phrases": [
+        "incomplete fix"
+      ]
+    },
+    {
+      "cve_id": null,
+      "ghsa_id": "GHSA-f37j-mqhm-fvh9",
+      "other_ids": [],
+      "phrases": [
+        "incomplete fix"
+      ]
+    }
+  ],
+  "retrieved_at_unix": 1798307538,
+  "severity": {
+    "critical": 41,
+    "high": 239,
+    "low": 68,
+    "medium": 233
+  },
+  "window": [
+    "2026-12-01",
+    "2026-12-25"
+  ]
+}

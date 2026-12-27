@@ -22,10 +22,17 @@ cannot have seen the answers.
 | Batch | Items (publish order) | Forecasts | Scored | Commitments |
 |---|---|---|---|---|
 | c0-b1 | 2026-12-01 00:37Z to 02:58Z | 20 | 19 | [c0-b1.jsonl](commitments/c0-b1.jsonl) |
-| c0-b2 | 2026-12-01 17:22Z to 19:27Z | 29 | 29 | sealed by a job; published in the next release |
+| c0-b2 | 2026-12-01 17:22Z to 19:27Z | 29 | 29 | [c0-b2.jsonl](commitments/c0-b2.jsonl) |
+| c0-b3 | 2026-12-01 21:13Z to 23:55Z | 28 | 23 | sealed by a job; published in a later release |
+| c0-b4 | 2026-12-01 23:55Z to 2026-12-02 15:32Z | 28 | 27 | sealed by a job; published in a later release |
 
-Goal: at least 150 scored items in cohort 0 by mid-January 2027. Interim grade 2027-06-30, final
-grade 2027-12-31.
+c0-b3 skips two malicious-package advisories (GHSA-2cv2-jjxv-85fg, GHSA-jwjq-c2gw-w78m), which have
+no fix to forecast. Five c0-b3 items and one c0-b4 item are unscored under the PREREG rule because
+sibling advisories in the snapshot cite their ids.
+
+Goal: at least 150 scored items in cohort 0 by mid-January 2027 (98 once c0-b3 and c0-b4 are
+published).
+Interim grade 2027-06-30, final grade 2027-12-31.
 
 ## Resolver
 
@@ -40,7 +47,9 @@ database and OSV that may make an item resolve YES:
 - `range_changed`: the item's own advisory now lists different affected or patched versions
 - `item_withdrawn`: the item's advisory was withdrawn (reported only)
 
-A candidate is not an outcome. Each one is graded with the fixed rubric in PREREG.md.
+A candidate is not an outcome. Each one is graded with the fixed rubric in PREREG.md. The first
+run (2026-12-27, c0-b1 only, window 2026-12-01 to 2026-12-27) finished without errors; its
+candidates are left ungraded until the interim grade.
 
 ```
 python resolver.py --cohort cohort0/advisories.jsonl --commitments "commitments/c0-*.jsonl" \

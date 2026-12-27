@@ -28,3 +28,4 @@ whose hypothesis may still describe a live, unfixed problem is revealed later, a
 | Batch | Forecasts | Scored | Sealed |
 |---|---|---|---|
 | c0-b1 | 20 | 19 | 2026-12-26 (job fix-forecast-commit-c0b1-v1) |
+| c0-b2 | 29 | 29 | 2026-12-27 (job fix-forecast-commit-c0b2-v1; forecasts file sha256 daba58b3...2e41) |

@@ -1,0 +1,9 @@
+{
+  "batches": [
+    "c0-b2"
+  ],
+  "forecasts": 29,
+  "forecasts_file_sha256": "daba58b3a91ee2232cd39b67758d943ebec220a402cf8c0e4ad2962e35bf2e41",
+  "scheme": "sha256(salt_hex + '\\n' + json.dumps(rec, sort_keys=True, separators=(',', ':'), ensure_ascii=False))",
+  "scored": 29
+}

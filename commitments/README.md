@@ -29,3 +29,4 @@ whose hypothesis may still describe a live, unfixed problem is revealed later, a
 |---|---|---|---|
 | c0-b1 | 20 | 19 | 2026-12-26 (job fix-forecast-commit-c0b1-v1) |
 | c0-b2 | 29 | 29 | 2026-12-27 (job fix-forecast-commit-c0b2-v1; forecasts file sha256 daba58b3...2e41) |
+| c0-b3 | 28 | 23 | 2026-12-27 (job fix-forecast-commit-c0b3-v1; forecasts file sha256 abfb2491...9607) |

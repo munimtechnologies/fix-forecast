@@ -24,9 +24,9 @@ cannot have seen the answers.
 | c0-b1 | 2026-12-01 00:37Z to 02:58Z | 20 | 19 | [c0-b1.jsonl](commitments/c0-b1.jsonl) |
 | c0-b2 | 2026-12-01 17:22Z to 19:27Z | 29 | 29 | [c0-b2.jsonl](commitments/c0-b2.jsonl) |
 | c0-b3 | 2026-12-01 21:13Z to 23:55Z | 28 | 23 | [c0-b3.jsonl](commitments/c0-b3.jsonl) |
-| c0-b4 | 2026-12-01 23:55Z to 2026-12-02 15:32Z | 28 | 27 | sealed by a job; published in a later release |
-| c0-b5 | 2026-12-02 15:32Z to 2026-12-03 02:28Z | 27 | 27 | sealed by a job; published in a later release |
-| c0-b6 | 2026-12-03 02:36Z to 21:32Z | 29 | 29 | sealed by a job; published in a later release |
+| c0-b4 | 2026-12-01 23:55Z to 2026-12-02 15:32Z | 28 | 27 | [c0-b4.jsonl](commitments/c0-b4.jsonl) |
+| c0-b5 | 2026-12-02 15:32Z to 2026-12-03 02:28Z | 27 | 27 | [c0-b5.jsonl](commitments/c0-b5.jsonl) |
+| c0-b6 | 2026-12-03 02:36Z to 21:32Z | 29 | 29 | [c0-b6.jsonl](commitments/c0-b6.jsonl) |
 
 c0-b3 skips two malicious-package advisories (GHSA-2cv2-jjxv-85fg, GHSA-jwjq-c2gw-w78m), which have
 no fix to forecast. Five c0-b3 items and one c0-b4 item are unscored under the PREREG rule because
@@ -34,8 +34,8 @@ sibling advisories in the snapshot cite their ids. c0-b5 and c0-b6 skip advisori
 reference (koa, jjwt, Convex Auth, Waline, one DOMPurify item) and three malicious-package
 advisories.
 
-Cohort 0 reaches 154 scored items once c0-b4 to c0-b6 are published, above the 150 planned.
-Interim grade 2027-06-30, final grade 2027-12-31.
+Cohort 0 is fully sealed: 161 forecasts, 154 of them scored, above the 150 planned. Forecasting
+for cohort 0 is closed. Interim grade 2027-06-30, final grade 2027-12-31.
 
 ## Resolver
 

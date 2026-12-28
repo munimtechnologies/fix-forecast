@@ -30,3 +30,9 @@ whose hypothesis may still describe a live, unfixed problem is revealed later, a
 | c0-b1 | 20 | 19 | 2026-12-26 (job fix-forecast-commit-c0b1-v1) |
 | c0-b2 | 29 | 29 | 2026-12-27 (job fix-forecast-commit-c0b2-v1; forecasts file sha256 daba58b3...2e41) |
 | c0-b3 | 28 | 23 | 2026-12-27 (job fix-forecast-commit-c0b3-v1; forecasts file sha256 abfb2491...9607) |
+| c0-b4 | 28 | 27 | 2026-12-28 (job fix-forecast-commit-c0b4-v1; forecasts file sha256 8d6a652c...30f2) |
+| c0-b5 | 27 | 27 | 2026-12-28 (job fix-forecast-commit-c0b5-v1; forecasts file sha256 617a5029...9a7d) |
+| c0-b6 | 29 | 29 | 2026-12-28 (job fix-forecast-commit-c0b6-v1; forecasts file sha256 8d1e5347...6838) |
+
+Batches c0-b4 to c0-b6 were forecast on 2026-12-27 and sealed on 2026-12-28; the hash job waited
+in the compute queue overnight. The forecast_utc inside each record shows when it was written.

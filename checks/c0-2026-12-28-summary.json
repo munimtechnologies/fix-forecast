@@ -1,0 +1,23 @@
+{
+  "candidates": 142,
+  "candidates_by_rule": {
+    "followup_same_target": 76,
+    "id_reference": 5,
+    "same_target_same_cwe": 61
+  },
+  "candidates_by_source": {
+    "github": 142
+  },
+  "errors": [],
+  "items_resolved": 161,
+  "items_with_any_candidate": 63,
+  "items_with_explicit_followup": [],
+  "note": "Candidates are not outcomes. Each is graded by the PREREG.md rubric at the interim and final grades.",
+  "records_github": 1014,
+  "records_osv": 226,
+  "retrieved_at_unix": 1798462761,
+  "window": [
+    "2026-12-01",
+    "2026-12-28"
+  ]
+}

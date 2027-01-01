@@ -1,0 +1,27 @@
+{
+  "candidates": 249,
+  "candidates_by_rule": {
+    "followup_same_target": 130,
+    "id_reference": 15,
+    "same_target_same_cwe": 104
+  },
+  "candidates_by_source": {
+    "github": 249
+  },
+  "errors": [],
+  "items_resolved": 161,
+  "items_with_any_candidate": 72,
+  "items_with_explicit_followup": [
+    "GHSA-5QR3-W62X-JMWX",
+    "GHSA-HQMV-QGP3-JX75",
+    "GHSA-P79R-MF8Q-R78H"
+  ],
+  "note": "Candidates are not outcomes. Each is graded by the PREREG.md rubric at the interim and final grades.",
+  "records_github": 1261,
+  "records_osv": 301,
+  "retrieved_at_unix": 1798762064,
+  "window": [
+    "2026-12-01",
+    "2027-01-01"
+  ]
+}
